@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>دعوة فرح هشام وخلود</title>
+<meta name="description" content="دعوة فرح هشام وخلود، الأربعاء 23 ديسمبر 2026، قاعة اركان، العاشر من رمضان.">
+<meta property="og:title" content="دعوة فرح هشام وخلود">
+<meta property="og:description" content="الأربعاء 23 ديسمبر 2026، 6 مساءً، قاعة اركان، العاشر من رمضان.">
+<meta name="theme-color" content="#fbf6ec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23a97f43'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23fbf6ec'/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: "Aref Ruqaa"; src: url("./fonts/aref-ruqaa-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Aref Ruqaa"; src: url("./fonts/aref-ruqaa-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Wed Naskh"; src: url("./fonts/amiri-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Wed Naskh"; src: url("./fonts/amiri-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+
+/* ---- page shell ---- */
+:root {
+    --ds-page: #fdfcfb;
+    --ds-raised: #f6f2ef;
+    --ds-ink: #4d3533;
+    --ds-ink-2: rgb(77 53 51 / 0.7);
+    --ds-hairline: rgb(77 53 51 / 0.1);
+    --ds-white: #ffffff;
+    --ds-teal: #73a89a;
+    --ds-red: #ed313e;
+}
+* { -webkit-tap-highlight-color: transparent; }
+html { background: var(--ds-raised); }
+body {
+    margin: 0;
+    background: var(--ds-raised);
+    color: var(--ds-ink);
+    font-family: "KMR Melange Grotesk", -apple-system, "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+}
+.file-card {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 20px 18px 36px;
+    background: var(--ds-page);
+    overflow-wrap: break-word;
+}
+@media (min-width: 700px) {
+    .file-card {
+        margin: 28px auto;
+        padding: 36px;
+        border-radius: 24px;
+        box-shadow: 0 1px 2px rgb(37 31 33 / 6%), 0 6px 18px rgb(37 31 33 / 5%);
+    }
+}
+
+/* ---- controls ---- */
+.file-button {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 18px;
+    border: 1px solid var(--ds-hairline);
+    border-radius: 10px;
+    background: var(--ds-white);
+    color: var(--ds-ink);
+    font: inherit;
+    font-weight: 400;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.file-button:active { background: var(--ds-raised); }
+.file-button[aria-pressed="true"] { background: var(--ds-teal); border-color: var(--ds-teal); color: #fff; }
+.file-button.is-compact { min-height: 40px; padding: 0 18px; }
+.file-button.is-pill { border-radius: 999px; padding: 0 24px; }
+.file-card :focus-visible { outline: 2px solid var(--ds-ink); outline-offset: 2px; }
+
+.file-control { display: flex; flex-direction: column; gap: 8px; }
+.file-control-label { color: var(--ds-ink-2); font-size: 12.5px; line-height: 20px; }
+.file-field {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: 46px;
+    padding: 0 16px;
+    border: 1px solid var(--ds-hairline);
+    border-radius: 10px;
+    background: var(--ds-white);
+    color: inherit;
+    font: inherit;
+    font-size: 16px;
+    font-weight: 400;
+    outline: none;
+    transition: border-color 0.15s ease;
+}
+.file-field:focus { border-color: var(--ds-teal); }
+.file-choice-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.file-p { margin: 0; line-height: 24px; text-wrap: pretty; }
+.file-closing { margin: 8px 0 0; color: var(--ds-ink-2); font-size: 12px; line-height: 20px; text-align: center; text-wrap: pretty; }
+
+/* ---- the invitation ---- */
+.wed-page {
+    --wed-ivory: #fbf6ec;
+    --wed-ivory-2: #f3e8d6;
+    --wed-green: #24382e;
+    --wed-gold: #a97f43;
+    --wed-gold-2: #d8bf94;
+    --wed-ink: #2b2a25;
+    --wed-ink-2: #6b665c;
+    font-family: "Wed Naskh", "KMR Melange Grotesk", serif;
+    color: var(--wed-ink);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.wed-hero > .file-button { align-self: center; }
+.wed-page .file-button { font-family: "Wed Naskh", "KMR Melange Grotesk", sans-serif; }
+
+.wed-hero {
+    background: radial-gradient(120% 80% at 50% 0%, #fffdf8 0%, var(--wed-ivory) 58%, var(--wed-ivory-2) 100%);
+    border-radius: 20px;
+    box-shadow: inset 0 0 0 1px rgba(169, 127, 67, 0.22);
+    padding: 26px 18px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.wed-bismillah { margin: 0; font-size: 12px; letter-spacing: 0.06em; color: var(--wed-gold); }
+.wed-verse { margin: 0; font-size: 13.5px; line-height: 2; color: var(--wed-ink-2); max-width: 32ch; }
+
+.wed-envelope { position: relative; width: min(100%, 320px); height: 196px; margin: 10px auto 6px; perspective: 900px; }
+.wed-env-back {
+    position: absolute; inset: 0; z-index: 1; border-radius: 10px;
+    background: linear-gradient(#f9f1e3, #ecdec7);
+    box-shadow: 0 22px 34px -24px rgba(36, 56, 46, 0.6);
+}
+.wed-letter {
+    position: absolute; inset: 18px 18px 16px; border-radius: 6px; z-index: 2;
+    background: #fffdf9;
+    box-shadow: 0 10px 20px -16px rgba(36, 56, 46, 0.5);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+    opacity: 0; transform: translateY(24px) scale(0.97);
+    transition: transform 0.95s cubic-bezier(0.2, 0.8, 0.2, 1) 0.28s, opacity 0.45s ease 0.28s;
+}
+.wed-hero.is-open .wed-letter { opacity: 1; transform: translateY(-24px); justify-content: flex-start; padding-top: 14px; }
+.wed-hero.is-open .wed-seal { opacity: 0; transition: opacity 0.4s ease 0.15s; }
+.wed-letter-kicker { font-size: 11px; letter-spacing: 0.14em; color: var(--wed-gold); }
+.wed-letter-names { font-family: "Aref Ruqaa", Georgia, serif; font-weight: 700; font-size: 28px; line-height: 1.3; color: var(--wed-green); }
+.wed-letter-names i, .wed-monogram i { font-style: normal; color: var(--wed-gold); font-size: 0.62em; padding: 0 2px; }
+.wed-letter-date { font-size: 13px; color: var(--wed-ink-2); }
+
+.wed-env-flap {
+    position: absolute; inset: 0; z-index: 4;
+    background: linear-gradient(#f8f0e1, #ebdcc4);
+    clip-path: polygon(0 0, 100% 0, 50% 62%);
+    transform-origin: top center;
+    transition: transform 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.wed-hero.is-open .wed-env-flap { transform: rotateX(-174deg); opacity: 0; transition: transform 0.85s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s ease 0.35s; }
+.wed-env-front {
+    position: absolute; inset: 0; z-index: 3; border-radius: 10px;
+    background: linear-gradient(#f2e6d2, #e6d5ba);
+    clip-path: polygon(0 100%, 0 12%, 50% 62%, 100% 12%, 100% 100%);
+}
+.wed-env-label {
+    position: absolute; left: 0; right: 0; top: 76%; z-index: 5; text-align: center;
+    font-size: 11px; letter-spacing: 0.18em; color: rgba(120, 88, 46, 0.85);
+}
+.wed-seal {
+    position: absolute; left: 50%; top: 56%; transform: translate(-50%, -50%); z-index: 6;
+    width: 50px; height: 50px; border-radius: 50%;
+    display: grid; place-items: center;
+    font-family: "Aref Ruqaa", Georgia, serif; font-size: 14px; color: #fff8ea;
+    background: radial-gradient(circle at 34% 28%, #cba471, #96703f 72%);
+    box-shadow: 0 8px 16px -8px rgba(36, 56, 46, 0.8), inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+    transition: opacity 0.4s ease;
+}
+
+.wed-hero-hint { margin: 0; font-size: 12.5px; color: var(--wed-ink-2); }
+
+.wed-section { padding: 10px 0 2px; display: flex; flex-direction: column; gap: 8px; }
+.wed-section .file-button { align-self: flex-start; }
+.wed-kicker { margin: 0; font-size: 11.5px; letter-spacing: 0.12em; color: var(--wed-gold); }
+.wed-h2 { margin: 0; font-family: "Aref Ruqaa", Georgia, serif; font-weight: 700; font-size: 23px; line-height: 1.5; color: var(--wed-green); }
+.wed-prose { margin: 0; font-size: 15px; line-height: 1.95; color: var(--wed-ink); }
+.wed-note { margin: 0; font-size: 12.5px; line-height: 1.75; color: var(--wed-ink-2); }
+.wed-error { margin: 0; font-size: 13px; color: var(--ds-red); }
+
+.wed-photo-frame {
+    margin: 6px 0 2px; height: 250px; border-radius: 16px;
+    background: linear-gradient(160deg, #f9f2e5, #efe2cc);
+    box-shadow: inset 0 0 0 1px rgba(169, 127, 67, 0.3), inset 0 0 0 8px #fffdf9, inset 0 0 0 9px rgba(169, 127, 67, 0.2);
+    display: grid; place-items: center;
+}
+.wed-monogram { font-family: "Aref Ruqaa", Georgia, serif; font-size: 32px; color: rgba(169, 127, 67, 0.65); }
+
+.wed-cards {
+    display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+    padding: 4px 2px 12px; margin: 0 -2px; scrollbar-width: thin;
+    mask-image: linear-gradient(90deg, transparent 0, #000 20px, #000 calc(100% - 20px), transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 20px, #000 calc(100% - 20px), transparent 100%);
+}
+.wed-card {
+    flex: 0 0 80%; scroll-snap-align: center; height: 148px;
+    background: transparent; border: 0; padding: 0; font: inherit; color: inherit;
+    perspective: 900px; cursor: pointer; text-align: start;
+}
+.wed-card-inner { position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.wed-card.is-flipped .wed-card-inner { transform: rotateY(180deg); }
+.wed-card-face {
+    position: absolute; inset: 0; border-radius: 14px; padding: 14px;
+    backface-visibility: hidden; -webkit-backface-visibility: hidden;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-align: center;
+}
+.wed-card-front { background: #fffdf9; box-shadow: inset 0 0 0 1px rgba(169, 127, 67, 0.3), 0 12px 20px -18px rgba(36, 56, 46, 0.8); }
+.wed-card-back { background: var(--wed-green); color: #f7f0e2; transform: rotateY(180deg); font-size: 14px; line-height: 1.85; }
+.wed-card-label { font-size: 11.5px; letter-spacing: 0.1em; color: var(--wed-gold); }
+.wed-card-line { font-family: "Aref Ruqaa", Georgia, serif; font-size: 19px; line-height: 1.5; color: var(--wed-green); }
+.wed-card-hint { margin-top: 2px; font-size: 11px; color: var(--wed-ink-2); }
+
+.wed-count { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.wed-count-cell {
+    background: #fffdf9; border-radius: 12px; padding: 12px 4px; text-align: center;
+    box-shadow: inset 0 0 0 1px rgba(169, 127, 67, 0.26);
+}
+.wed-count-value { display: block; font-family: Georgia, "Aref Ruqaa", serif; font-size: 25px; line-height: 1.1; color: var(--wed-green); font-variant-numeric: tabular-nums; }
+.wed-count-label { display: block; margin-top: 5px; font-size: 11.5px; color: var(--wed-ink-2); }
+
+.wed-map {
+    margin: 4px 0 2px; border-radius: 16px; overflow: hidden;
+    box-shadow: inset 0 0 0 1px rgba(169, 127, 67, 0.3);
+    background: #f2ece0;
+}
+.wed-map img { display: block; width: 100%; height: auto; }
+
+.wed-timeline { list-style: none; margin: 2px 0 0; padding: 0; }
+.wed-timeline-item { display: flex; gap: 12px; align-items: baseline; padding: 11px 0; border-bottom: 1px solid rgba(169, 127, 67, 0.22); }
+.wed-timeline-item:last-child { border-bottom: 0; }
+.wed-timeline-time { flex: 0 0 60px; font-size: 12.5px; color: var(--wed-gold); font-variant-numeric: tabular-nums; }
+.wed-timeline-body { display: flex; flex-direction: column; gap: 2px; }
+.wed-timeline-title { font-size: 15px; font-weight: 700; color: var(--wed-ink); }
+.wed-timeline-note { font-size: 12.5px; color: var(--wed-ink-2); }
+
+.wed-rsvp, .wed-rsvp-done { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.wed-rsvp > *, .wed-rsvp-done > * { max-width: 100%; }
+.wed-rsvp-thanks { margin: 0; font-family: "Aref Ruqaa", Georgia, serif; font-size: 21px; color: var(--wed-green); }
+.wed-rsvp[hidden], .wed-rsvp-done[hidden] { display: none; }
+
+.wed-orn { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 16px 0 4px; }
+.wed-orn span { height: 1px; width: 52px; background: linear-gradient(90deg, transparent, rgba(169, 127, 67, 0.5), transparent); }
+.wed-orn i { width: 5px; height: 5px; background: var(--wed-gold); transform: rotate(45deg); }
+
+@media (min-width: 768px) {
+    .wed-hero { padding: 34px 32px 30px; }
+    .wed-verse { font-size: 15px; }
+    .wed-envelope { width: 340px; height: 208px; }
+    .wed-letter-names { font-size: 32px; }
+    .wed-h2 { font-size: 27px; }
+    .wed-cards { overflow: visible; }
+    .wed-card { flex: 1 1 0; height: 156px; }
+    .wed-photo-frame { height: 300px; }
+    .wed-count-cell { padding: 16px 6px; }
+    .wed-count-value { font-size: 30px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wed-letter, .wed-env-flap, .wed-card-inner, .file-button { transition-duration: 0.01ms !important; }
+}
+</style>
+</head>
+<body>
+<main class="file-card">
+<div class="wed-page">
+    <div class="wed-hero">
+        <p class="wed-bismillah">بسم الله الرحمن الرحيم</p>
+        <p class="wed-verse">ومن آياته أن خلق لكم من أنفسكم أزواجًا لتسكنوا إليها، وجعل بينكم مودة ورحمة</p>
+        <div class="wed-envelope">
+            <span class="wed-env-back" aria-hidden="true"></span>
+            <span class="wed-letter" aria-hidden="true">
+                <span class="wed-letter-kicker">دعوة زفاف</span>
+                <span class="wed-letter-names">هشام وخلود</span>
+            </span>
+            <span class="wed-env-flap" aria-hidden="true"></span>
+            <span class="wed-env-front" aria-hidden="true"></span>
+            <span class="wed-env-label" aria-hidden="true">دعوة زفاف</span>
+            <span class="wed-seal" aria-hidden="true">هـ خ</span>
+        </div>
+        <button type="button" class="file-button is-pill" data-variant="secondary" id="open-invite">افتح الدعوة</button>
+    </div>
+
+    <section class="wed-section">
+        <p class="wed-kicker">بكل فرح</p>
+        <h2 class="wed-h2">هشام وخلود</h2>
+        <p class="wed-prose">بنعزمكم انتو وعائلاتكم تشاركونا أجمل ليلة في حياتنا، وتفرحوا معانا من قلبكم.</p>
+        <div class="wed-photo-frame">
+            <span class="wed-monogram">هـ و خ</span>
+        </div>
+        <p class="wed-note">مكان صورة العروسين، بتتحط هنا أول ما توصل.</p>
+    </section>
+
+    <div class="wed-orn" aria-hidden="true"><span></span><i></i><span></span></div>
+
+    <section class="wed-section">
+        <p class="wed-kicker">الموعد</p>
+        <h2 class="wed-h2">الأربعاء 23 ديسمبر 2026</h2>
+        <div class="wed-cards">
+            <button type="button" class="wed-card" aria-pressed="false">
+                <span class="wed-card-inner">
+                    <span class="wed-card-face wed-card-front">
+                        <span class="wed-card-label">اليوم</span>
+                        <span class="wed-card-line">الأربعاء</span>
+                        <span class="wed-card-line">23 ديسمبر 2026</span>
+                        <span class="wed-card-hint">اضغط للتفاصيل</span>
+                    </span>
+                    <span class="wed-card-face wed-card-back">وسط الأسبوع، وده أحسن يوم نلاقيكم فيه.</span>
+                </span>
+            </button>
+            <button type="button" class="wed-card" aria-pressed="false">
+                <span class="wed-card-inner">
+                    <span class="wed-card-face wed-card-front">
+                        <span class="wed-card-label">الوقت</span>
+                        <span class="wed-card-line">6 مساءً</span>
+                        <span class="wed-card-line">بتوقيت مصر</span>
+                        <span class="wed-card-hint">اضغط للتفاصيل</span>
+                    </span>
+                    <span class="wed-card-face wed-card-back">الاستقبال بيبدأ 5:30، وعقد القران 6 بالظبط.</span>
+                </span>
+            </button>
+            <button type="button" class="wed-card" aria-pressed="false">
+                <span class="wed-card-inner">
+                    <span class="wed-card-face wed-card-front">
+                        <span class="wed-card-label">بالتقويم الهجري</span>
+                        <span class="wed-card-line">14 رجب 1448</span>
+                        <span class="wed-card-line">هـ</span>
+                        <span class="wed-card-hint">اضغط للتفاصيل</span>
+                    </span>
+                    <span class="wed-card-face wed-card-back">الأسبوع الرابع من شهر رجب.</span>
+                </span>
+            </button>
+        </div>
+        <p class="wed-note">اسحب الكروت، واضغط على أي كارت يتقلب.</p>
+    </section>
+
+    <section class="wed-section">
+        <p class="wed-kicker">باقي على الفرح</p>
+        <div class="wed-count">
+            <div class="wed-count-cell"><span class="wed-count-value" dir="ltr">00</span><span class="wed-count-label">يوم</span></div>
+            <div class="wed-count-cell"><span class="wed-count-value" dir="ltr">00</span><span class="wed-count-label">ساعة</span></div>
+            <div class="wed-count-cell"><span class="wed-count-value" dir="ltr">00</span><span class="wed-count-label">دقيقة</span></div>
+            <div class="wed-count-cell"><span class="wed-count-value" dir="ltr">00</span><span class="wed-count-label">ثانية</span></div>
+        </div>
+    </section>
+
+    <div class="wed-orn" aria-hidden="true"><span></span><i></i><span></span></div>
+
+    <section class="wed-section">
+        <p class="wed-kicker">المكان</p>
+        <h2 class="wed-h2">قاعة اركان</h2>
+        <p class="wed-prose">العاشر من رمضان، محافظة الشرقية</p>
+        <figure class="wed-map">
+            <img src="map.png" alt="خريطة المكان: قاعة اركان في العاشر من رمضان" width="780" height="520">
+        </figure>
+        <p class="wed-note">الخريطة من OpenStreetMap، والدبوس على مكان القاعة بالظبط.</p>
+        <a class="file-button" data-variant="secondary" href="https://maps.app.goo.gl/Qgo6K5xqznttzcJF7" target="_blank" rel="noopener noreferrer"><span>افتح في الخرائط</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18.25 15.25V5.75M18.25 5.75H8.75M18.25 5.75L6 18" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+        <p class="wed-note">كود المكان على خرائط جوجل: <bdi>8QRC+GC9</bdi></p>
+    </section>
+
+    <div class="wed-orn" aria-hidden="true"><span></span><i></i><span></span></div>
+
+    <section class="wed-section">
+        <p class="wed-kicker">خطة الليلة</p>
+        <h2 class="wed-h2">الترتيب من أول ما تيجي</h2>
+        <ol class="wed-timeline">
+            <li class="wed-timeline-item"><span class="wed-timeline-time">5:30 م</span><span class="wed-timeline-body"><span class="wed-timeline-title">الاستقبال</span><span class="wed-timeline-note">قهوة وحلويات على الباب</span></span></li>
+            <li class="wed-timeline-item"><span class="wed-timeline-time">6:00 م</span><span class="wed-timeline-body"><span class="wed-timeline-title">عقد القران</span><span class="wed-timeline-note">اللحظة اللي مستنيينها</span></span></li>
+            <li class="wed-timeline-item"><span class="wed-timeline-time">6:45 م</span><span class="wed-timeline-body"><span class="wed-timeline-title">التهاني والصور</span><span class="wed-timeline-note">مع كل اللي بتحبهم</span></span></li>
+            <li class="wed-timeline-item"><span class="wed-timeline-time">8:00 م</span><span class="wed-timeline-body"><span class="wed-timeline-title">العشاء</span></span></li>
+            <li class="wed-timeline-item"><span class="wed-timeline-time">9:30 م</span><span class="wed-timeline-body"><span class="wed-timeline-title">الزفة والحفلة</span><span class="wed-timeline-note">لحد ما نخلص</span></span></li>
+        </ol>
+        <p class="wed-note">الخطة دي مقترحة، وبتتظبط على حسب القاعة.</p>
+    </section>
+
+    <div class="wed-orn" aria-hidden="true"><span></span><i></i><span></span></div>
+
+    <section class="wed-section">
+        <p class="wed-kicker">تأكيد الحضور</p>
+        <h2 class="wed-h2">قولنا هتيجي؟</h2>
+        <p class="file-p">اكتب اسمك وقولنا هتحضر ولا لأ، عشان نحجز مكانك.</p>
+        <div class="wed-rsvp" id="rsvp">
+            <div class="file-control">
+                <label for="rsvp-name" class="file-control-label">اسمك</label>
+                <input id="rsvp-name" class="file-field" type="text" autocomplete="name" value="">
+            </div>
+            <div class="file-control" role="group" aria-labelledby="rsvp-attend-label">
+                <span id="rsvp-attend-label" class="file-control-label">هتحضر؟</span>
+                <div class="file-choice-row" id="rsvp-attend">
+                    <button type="button" class="file-button is-compact" data-variant="secondary" data-value="yes" aria-pressed="true">هحضر</button>
+                    <button type="button" class="file-button is-compact" data-variant="secondary" data-value="no" aria-pressed="false">مش هقدر</button>
+                </div>
+            </div>
+            <div class="file-control" role="group" aria-labelledby="rsvp-guests-label" id="rsvp-guests-control">
+                <span id="rsvp-guests-label" class="file-control-label">معاك كام؟</span>
+                <div class="file-choice-row" id="rsvp-guests">
+                    <button type="button" class="file-button is-compact" data-variant="secondary" data-value="1" aria-pressed="false">لوحدي</button>
+                    <button type="button" class="file-button is-compact" data-variant="secondary" data-value="2" aria-pressed="true">2</button>
+                    <button type="button" class="file-button is-compact" data-variant="secondary" data-value="3" aria-pressed="false">3</button>
+                    <button type="button" class="file-button is-compact" data-variant="secondary" data-value="4" aria-pressed="false">4 أو أكتر</button>
+                </div>
+            </div>
+            <p class="wed-error" role="alert" id="rsvp-error" hidden></p>
+            <button type="button" class="file-button" data-variant="secondary" id="rsvp-send">ابعت التأكيد</button>
+            <p class="wed-note">الرد في النسخة دي مش بيتبعت لحد. في النسخة النهائية بيوصلك على واتساب.</p>
+        </div>
+    </section>
+
+    <footer class="file-closing">نسخة تجريبية اتعملت 16 ديسمبر 2026. الأسماء والموعد والمكان حقيقيين، وخطة الليلة مقترحة.</footer>
+</div>
+</main>
+<script>
+(function () {
+    'use strict';
+
+    /* countdown to the wedding: 23 Dec 2026, 6:00 PM Egypt time (UTC+2) */
+    var START = new Date('2026-12-23T18:00:00+02:00').getTime();
+    var values = document.querySelectorAll('.wed-count-value');
+    function pad(n) { return String(n).padStart(2, '0'); }
+    function tick() {
+        var total = Math.max(0, Math.floor((START - Date.now()) / 1000));
+        var parts = [Math.floor(total / 86400), Math.floor((total % 86400) / 3600), Math.floor((total % 3600) / 60), total % 60];
+        for (var i = 0; i < values.length; i++) { values[i].textContent = pad(parts[i]); }
+    }
+    tick();
+    window.setInterval(tick, 1000);
+
+    /* the envelope opens once */
+    var hero = document.querySelector('.wed-hero');
+    var openBtn = document.getElementById('open-invite');
+    openBtn.addEventListener('click', function () {
+        hero.classList.add('is-open');
+        var letter = hero.querySelector('.wed-letter');
+        if (letter) { letter.setAttribute('aria-hidden', 'false'); }
+        var hint = document.createElement('p');
+        hint.className = 'wed-hero-hint';
+        hint.textContent = 'انزل تحت لكل تفاصيل الفرح';
+        openBtn.parentNode.replaceChild(hint, openBtn);
+    });
+
+    /* date cards flip */
+    var cards = document.querySelectorAll('.wed-card');
+    for (var c = 0; c < cards.length; c++) {
+        cards[c].addEventListener('click', function () {
+            var on = this.classList.toggle('is-flipped');
+            this.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+    }
+
+    /* choice rows behave like one selection each */
+    function selectIn(row, chosen) {
+        var buttons = row.querySelectorAll('button');
+        for (var i = 0; i < buttons.length; i++) {
+            buttons[i].setAttribute('aria-pressed', buttons[i] === chosen ? 'true' : 'false');
+        }
+    }
+    function chosenValue(row) {
+        var on = row.querySelector('button[aria-pressed="true"]');
+        return on ? on.getAttribute('data-value') : '';
+    }
+    var attendRow = document.getElementById('rsvp-attend');
+    var guestsRow = document.getElementById('rsvp-guests');
+    var guestsControl = document.getElementById('rsvp-guests-control');
+    attendRow.addEventListener('click', function (e) {
+        var btn = e.target.closest('button');
+        if (!btn) { return; }
+        selectIn(attendRow, btn);
+        guestsControl.hidden = btn.getAttribute('data-value') === 'no';
+    });
+    guestsRow.addEventListener('click', function (e) {
+        var btn = e.target.closest('button');
+        if (!btn) { return; }
+        selectIn(guestsRow, btn);
+    });
+
+    /* the demo reply */
+    var form = document.getElementById('rsvp');
+    var nameInput = document.getElementById('rsvp-name');
+    var error = document.getElementById('rsvp-error');
+    var send = document.getElementById('rsvp-send');
+    var done = null;
+
+    send.addEventListener('click', function () {
+        var name = nameInput.value.trim();
+        if (name.length < 2) {
+            error.textContent = 'اكتب اسمك الأول على الأقل.';
+            error.hidden = false;
+            nameInput.focus();
+            return;
+        }
+        error.hidden = true;
+
+        var attending = chosenValue(attendRow);
+        var guests = chosenValue(guestsRow) || '1';
+
+        done = document.createElement('div');
+        done.className = 'wed-rsvp-done';
+
+        var thanks = document.createElement('p');
+        thanks.className = 'wed-rsvp-thanks';
+        thanks.textContent = 'شكرًا يا ' + name;
+
+        var line = document.createElement('p');
+        line.className = 'wed-prose';
+        line.textContent = attending === 'yes'
+            ? 'سجلنا حضورك، ومعاك ' + guests + ' كمان. مستنيينك.'
+            : 'سجلنا إنك مش هتقدر تيجي. هنوحشك.';
+
+        var note = document.createElement('p');
+        note.className = 'wed-note';
+        note.textContent = 'دي نسخة تجريبية، فالرد لسه مش بيوصل لحد. في النسخة النهائية هيوصل على واتساب على طول.';
+
+        var back = document.createElement('button');
+        back.type = 'button';
+        back.className = 'file-button';
+        back.setAttribute('data-variant', 'secondary');
+        back.textContent = 'عدّل الرد';
+        back.addEventListener('click', function () {
+            if (done && done.parentNode) { done.parentNode.removeChild(done); }
+            done = null;
+            form.hidden = false;
+        });
+
+        done.appendChild(thanks);
+        done.appendChild(line);
+        done.appendChild(note);
+        done.appendChild(back);
+        form.parentNode.insertBefore(done, form.nextSibling);
+        form.hidden = true;
+    });
+})();
+</script>
+</body>
+</html>

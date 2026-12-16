@@ -120,6 +120,7 @@ body.opened .invite{transform:none}
 /* ---------- hero ---------- */
 .hero{position:relative;overflow:hidden;background:#EFE6CF}
 .hero__img{display:block;width:100%;height:auto;transform-origin:50% 42%;animation:ken 22s ease-in-out infinite alternate}
+.hero__vid{display:block;width:100%;height:auto;aspect-ratio:1176/1764;object-fit:cover;background:#EFE6CF}
 @keyframes ken{from{transform:scale(1)}to{transform:scale(1.06)}}
 .hero__par{transform:translate3d(0,0,0) scale(1.06);will-change:transform}
 .hero__fx{position:absolute;inset:0;overflow:hidden;pointer-events:none}
@@ -363,7 +364,11 @@ body.opened .invite{transform:none}
   <!-- HERO -->
   <section class="hero">
     <div class="hero__par" id="heroPar">
-      <img class="hero__img" src="img/hero.webp" alt="هشام و خلود" width="1176" height="1764" fetchpriority="high">
+      <video class="hero__vid" id="heroVid" autoplay muted loop playsinline preload="auto"
+             poster="img/hero.webp" width="1176" height="1764" aria-label="هشام و خلود">
+        <source src="img/hero-loop.mp4" type="video/mp4">
+        <img class="hero__img" src="img/hero.webp" alt="هشام و خلود" width="1176" height="1764" fetchpriority="high">
+      </video>
     </div>
     <div class="hero__fx" aria-hidden="true">
       <span class="glow glow--l"></span><span class="glow glow--r"></span>

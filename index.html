@@ -328,6 +328,8 @@ body.opened .invite{transform:none}
 }
 .opt input:checked ~ .txt{color:var(--gold-deep);font-weight:700}
 .form .btn-gold{width:100%;border:0;text-align:center;cursor:pointer;margin-top:4px}
+.form .btn-gold[disabled]{opacity:.7}
+.form-err{display:none;margin:10px 0 0;font-size:13px;color:#B4553F;text-align:center}
 
 /* ---------- thanks ---------- */
 .thanks{display:none;position:relative;padding:34px 22px 10px;text-align:center;overflow:hidden}
@@ -475,6 +477,7 @@ body.opened .invite{transform:none}
         <textarea id="msg" name="msg" placeholder="اكتب تهنئتك هنا"></textarea>
       </div>
       <button class="btn-gold" type="submit">إرسال</button>
+      <p class="form-err" id="formErr">معلش، الرد ما وصلش. اتأكد من النت وجرّب تاني.</p>
     </form>
   </section>
 
@@ -578,12 +581,34 @@ body.opened .invite{transform:none}
     Array.prototype.forEach.call(document.querySelectorAll('.reveal'),function(n){n.classList.add('in');});
   }
 
+  var FS_URL='https://firestore.googleapis.com/v1/projects/alsayad-27dfd/databases/(default)/documents/rsvps?key=AIzaSyB66QpPmO1N06W4OQg8M3A9wc87Qfz1YfM';
+  var submitBtn=form.querySelector('button[type="submit"]');
+  var errEl=document.getElementById('formErr');
   form.addEventListener('submit',function(ev){
     ev.preventDefault();
     var nm=document.getElementById('nm');
+    var msgEl=document.getElementById('msg');
+    var att=form.querySelector('input[name="attend"]:checked');
     if(!nm.value.trim()){nm.focus();return;}
-    thanks.classList.add('on');
-    thanks.scrollIntoView({behavior:'smooth',block:'start'});
+    errEl.style.display='none';
+    var payload={fields:{
+      name:{stringValue:nm.value.trim().slice(0,120)},
+      attend:{stringValue:att?att.value:'yes'},
+      msg:{stringValue:(msgEl.value||'').trim().slice(0,800)},
+      createdAt:{timestampValue:new Date().toISOString()}
+    }};
+    submitBtn.disabled=true;submitBtn.textContent='بيتبعت...';
+    fetch(FS_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+      .then(function(r){if(!r.ok){throw new Error('http '+r.status);}return r.json();})
+      .then(function(){
+        form.style.display='none';
+        thanks.classList.add('on');
+        thanks.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+      .catch(function(){
+        submitBtn.disabled=false;submitBtn.textContent='إرسال';
+        errEl.style.display='block';
+      });
   });
 })();
 </script>

@@ -330,6 +330,10 @@ body.opened .invite{transform:none}
 .form .btn-gold{width:100%;border:0;text-align:center;cursor:pointer;margin-top:4px}
 .form .btn-gold[disabled]{opacity:.7}
 .form-err{display:none;margin:10px 0 0;font-size:13px;color:#B4553F;text-align:center}
+.fld select{width:100%;border:1px solid rgba(169,127,67,.32);border-radius:8px;background:#fff;padding:11px 12px;font-family:'Amiri',serif;font-size:15.5px;color:var(--ink);outline:none}
+.btn-wa{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:10px;background:#fff;border:1px solid rgba(37,211,102,.55);color:#1F6B45;border-radius:26px;padding:11px 18px;font-family:'Aref Ruqaa',serif;font-size:16px;cursor:pointer;box-shadow:0 4px 12px rgba(37,211,102,.12)}
+.btn-wa[disabled]{opacity:.7}
+.btn-wa svg{width:18px;height:18px;fill:#25D366;flex:0 0 18px}
 
 /* ---------- thanks ---------- */
 .thanks{display:none;position:relative;padding:34px 22px 10px;text-align:center;overflow:hidden}
@@ -473,11 +477,23 @@ body.opened .invite{transform:none}
         </div>
       </div>
       <div class="fld">
+        <label for="guests">عدد الأفراد</label>
+        <select id="guests" name="guests">
+          <option value="1">١</option>
+          <option value="2">٢</option>
+          <option value="3">٣</option>
+          <option value="4">٤</option>
+          <option value="5">٥</option>
+          <option value="6">٦ أو أكثر</option>
+        </select>
+      </div>
+      <div class="fld">
         <label for="msg">تهنئة للعروسين</label>
         <textarea id="msg" name="msg" placeholder="اكتب تهنئتك هنا"></textarea>
       </div>
       <button class="btn-gold" type="submit">إرسال</button>
       <p class="form-err" id="formErr">معلش، الرد ما وصلش. اتأكد من النت وجرّب تاني.</p>
+      <button class="btn-wa" type="button" id="waBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4z"/></svg>ابعت التأكيد على واتساب</button>
     </form>
   </section>
 
@@ -581,34 +597,75 @@ body.opened .invite{transform:none}
     Array.prototype.forEach.call(document.querySelectorAll('.reveal'),function(n){n.classList.add('in');});
   }
 
-  var FS_URL='https://firestore.googleapis.com/v1/projects/alsayad-27dfd/databases/(default)/documents/rsvps?key=AIzaSyB66QpPmO1N06W4OQg8M3A9wc87Qfz1YfM';
+  var FS_URL='https://firestore.googleapis.com/v1/projects/alsayad-27dfd/databases/(default)/documents/rsvp?key=AIzaSyB66QpPmO1N06W4OQg8M3A9wc87Qfz1YfM';
+  var WA_PHONE='201030501779';
   var submitBtn=form.querySelector('button[type="submit"]');
+  var waBtn=document.getElementById('waBtn');
   var errEl=document.getElementById('formErr');
+  var WA_LABEL=waBtn.innerHTML;
+  if(!WA_PHONE){waBtn.style.display='none';}
+
+  function collect(){
+    var nm=document.getElementById('nm');
+    var msgEl=document.getElementById('msg');
+    var gEl=document.getElementById('guests');
+    var att=form.querySelector('input[name="attend"]:checked');
+    return {
+      name:nm.value.trim(),
+      attend:att?att.value:'yes',
+      guests:gEl?gEl.value:'1',
+      msg:(msgEl.value||'').trim()
+    };
+  }
+  function save(d){
+    var payload={fields:{
+      name:{stringValue:d.name.slice(0,120)},
+      attend:{stringValue:d.attend},
+      guests:{stringValue:d.guests},
+      msg:{stringValue:d.msg.slice(0,800)},
+      createdAt:{timestampValue:new Date().toISOString()}
+    }};
+    return fetch(FS_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+      .then(function(r){if(!r.ok){throw new Error('http '+r.status);}return r.json();});
+  }
+  function showThanks(){
+    form.style.display='none';
+    thanks.classList.add('on');
+    thanks.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function waText(d){
+    var g=(d.guests==='6')?'٦ أو أكثر':d.guests;
+    return 'تأكيد حضور فرح هشام وخلود\n'
+      +'الاسم: '+d.name+'\n'
+      +'الحضور: '+(d.attend==='yes'?'حاضر':'معتذر')+'\n'
+      +'العدد: '+g+'\n'
+      +'رسالة: '+(d.msg||'-');
+  }
+
   form.addEventListener('submit',function(ev){
     ev.preventDefault();
     var nm=document.getElementById('nm');
-    var msgEl=document.getElementById('msg');
-    var att=form.querySelector('input[name="attend"]:checked');
-    if(!nm.value.trim()){nm.focus();return;}
+    var d=collect();
+    if(!d.name){nm.focus();return;}
     errEl.style.display='none';
-    var payload={fields:{
-      name:{stringValue:nm.value.trim().slice(0,120)},
-      attend:{stringValue:att?att.value:'yes'},
-      msg:{stringValue:(msgEl.value||'').trim().slice(0,800)},
-      createdAt:{timestampValue:new Date().toISOString()}
-    }};
     submitBtn.disabled=true;submitBtn.textContent='بيتبعت...';
-    fetch(FS_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
-      .then(function(r){if(!r.ok){throw new Error('http '+r.status);}return r.json();})
-      .then(function(){
-        form.style.display='none';
-        thanks.classList.add('on');
-        thanks.scrollIntoView({behavior:'smooth',block:'start'});
-      })
-      .catch(function(){
-        submitBtn.disabled=false;submitBtn.textContent='إرسال';
-        errEl.style.display='block';
-      });
+    save(d).then(showThanks).catch(function(){
+      submitBtn.disabled=false;submitBtn.textContent='إرسال';
+      errEl.style.display='block';
+    });
+  });
+
+  waBtn.addEventListener('click',function(){
+    var nm=document.getElementById('nm');
+    var d=collect();
+    if(!d.name){nm.focus();errEl.textContent='اكتب اسمك الأول عشان التأكيد يتبعت.';errEl.style.display='block';return;}
+    errEl.style.display='none';
+    window.open('https://wa.me/'+WA_PHONE+'?text='+encodeURIComponent(waText(d)),'_blank');
+    waBtn.disabled=true;waBtn.textContent='بيتبعت...';
+    save(d).then(showThanks).catch(function(){
+      waBtn.disabled=false;waBtn.innerHTML=WA_LABEL;
+      showThanks();
+    });
   });
 })();
 </script>

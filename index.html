@@ -364,6 +364,14 @@ body.opened .invite{transform:none}
   <!-- HERO -->
   <section class="hero">
     <div class="hero__par" id="heroPar">
+      <!-- ============================================================
+           HERO VIDEO (single swap point)
+           To replace the hero clip: overwrite img/hero-loop.mp4 with the new
+           file (H.264 mp4, yuv420p, no audio needed, same or larger size),
+           and overwrite img/hero.webp with a poster frame from it.
+           Nothing else in this file needs to change. The <img> inside the
+           <video> tag is only the fallback for browsers that cannot play it.
+           ============================================================ -->
       <video class="hero__vid" id="heroVid" autoplay muted loop playsinline preload="auto"
              poster="img/hero.webp" width="1176" height="1764" aria-label="هشام و خلود">
         <source src="img/hero-loop.mp4" type="video/mp4">

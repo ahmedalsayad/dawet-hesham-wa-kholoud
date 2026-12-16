@@ -121,7 +121,7 @@ body.opened .invite{transform:none}
 .hero{position:relative;overflow:hidden;background:#EFE6CF}
 .hero__img{display:block;width:100%;height:auto;transform-origin:50% 42%;animation:ken 22s ease-in-out infinite alternate}
 @keyframes ken{from{transform:scale(1)}to{transform:scale(1.06)}}
-.hero__par{transform:translate3d(0,0,0) scale(1.16);will-change:transform}
+.hero__par{transform:translate3d(0,0,0) scale(1.06);will-change:transform}
 .hero__fx{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .hero__fx .glow{
   position:absolute;width:130px;height:130px;border-radius:50%;
@@ -452,7 +452,7 @@ body.opened .invite{transform:none}
     <p class="hall-latin">Arkan Hall</p>
     <p class="hall-ar">قاعة اركان · العاشر من رمضان · محافظة الشرقية</p>
     <div class="map">
-      <img src="map.webp" alt="خريطة موقع قاعة اركان" loading="lazy" decoding="async" width="1260" height="1040">
+      <img src="map.webp" alt="خريطة موقع قاعة اركان" decoding="async" width="1260" height="1040">
       <a class="map__pill" href="https://maps.app.goo.gl/Qgo6K5xqznttzcJF7" target="_blank" rel="noopener">الفتح في خرائط Google</a>
     </div>
     <div class="center">
@@ -520,7 +520,7 @@ body.opened .invite{transform:none}
     if(ticking)return;ticking=true;
     requestAnimationFrame(function(){
       var y=window.pageYOffset||document.documentElement.scrollTop||0;
-      if(heroPar&&y<1200){heroPar.style.transform='translate3d(0,'+Math.min(y*0.12,42).toFixed(1)+'px,0) scale(1.16)';}
+      if(heroPar&&y<1200){heroPar.style.transform='translate3d(0,'+Math.min(y*0.07,20).toFixed(1)+'px,0) scale(1.06)';}
       ticking=false;
     });
   }
